@@ -34,7 +34,6 @@ import re
 class GameValidator:
     def __init__(self, red, green, blue):
         self.max_red = red
-        self.max_green = red
         self.max_green = green
         self.max_blue = blue
 
